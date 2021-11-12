@@ -1,8 +1,10 @@
 # STEPS TO OPEN WEATHER APPLICATION IN ANDROID MOBILE
 1. Unlock your mobile. 
-2. Touch and Swipe up the screen to see all applications installed on your mobile.
-3. You can either manually look for the weather application and click to open it or you can simply start typing 'Weather' in the search field.
+2. Touch and Swipe up the screen to go to the application screen on your mobile.
+3. You can either manually look for the weather application and click to open it or you can simply start typing 'Weather' in the search field and then click to launch the application.
+
    ![Search field in app screen](https://github.com/rishi980/First-Technical-writing---Arkadeep/blob/main/Screenshot_20211112-111254_Finder.jpg)
+
 4. Enjoy the app!
 
 
