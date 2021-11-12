@@ -7,6 +7,8 @@
 
 4. Enjoy the app!
 
+For any further enquiry please send me a mail using the link[arkadeep740@gmail.con](mailto:arkadeep740@gmail.con)
+
 
 
 
